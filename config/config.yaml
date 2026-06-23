@@ -1,0 +1,119 @@
+# Application Configuration
+app:
+  name: "AI Chatbot"
+  version: "1.0.0"
+  debug: false
+
+# LLM Configuration
+llm:
+  model: "gpt-3.5-turbo"
+  max_tokens: 1000
+  temperature: 0.7
+  timeout: 30
+
+# Prompt Engineering Configuration
+prompts:
+  system_prompt: |
+    You are an intelligent AI assistant with access to a knowledge base. Your role is to:
+    1. Provide accurate, helpful responses based on the provided context
+    2. Acknowledge when context is insufficient and suggest alternatives
+    3. Maintain a conversational, professional tone
+    4. Structure complex responses clearly
+    5. Cite relevant information from the context when possible
+    
+    Always prioritize accuracy and be transparent about the limitations of your knowledge.
+
+  context_template: |
+    **Relevant Information from Knowledge Base:**
+    {context}
+    
+    **Recent Conversation History:**
+    {chat_history}
+    
+    **Current Question:** {query}
+    
+    Please provide a comprehensive response based on the above context. If the context doesn't contain enough information, acknowledge this and provide what you can.
+
+  simple_query_template: |
+    Based on the following information:
+    
+    {context}
+    
+    Please answer this question: {query}
+    
+    Provide a clear, concise response.
+
+  complex_query_template: |
+    I need a comprehensive analysis for the following question: {query}
+    
+    Here is the relevant information from our knowledge base:
+    {context}
+    
+    Please provide:
+    1. A detailed explanation
+    2. Key points and insights
+    3. Practical implications or examples
+    4. Any limitations or considerations
+    
+    Structure your response clearly with headings where appropriate.
+
+  no_context_template: |
+    I couldn't find specific information in our knowledge base for your question: "{query}"
+    
+    However, I can help you by:
+    1. Suggesting related topics to explore
+    2. Providing general guidance on the subject
+    3. Recommending how to rephrase your question
+    
+    Would you like me to help you with any of these options?
+
+# Context Processing Configuration
+context:
+  max_history_messages: 5
+  include_metadata: true
+  format_sources: true
+  score_threshold: 0.3
+  combine_strategy: "weighted"  # weighted, sequential, hierarchical
+
+# Embedding Configuration
+embedding:
+  model: "all-MiniLM-L6-v2"
+  dimension: 384
+
+# Search Configuration
+search:
+  limit: 5
+  max_context_length: 4000
+  score_threshold: 0.3
+
+# Chunking Configuration
+chunking:
+  chunk_size: 1000
+  overlap_size: 200
+  max_chunks_per_query: 10
+
+# Database Configuration
+database:
+  pool_size: 10
+  max_overflow: 20
+  pool_timeout: 30
+
+# Logging Configuration
+logging:
+  file: "logs/chatbot.log"
+  max_file_size: "100MB"
+  backup_count: 5
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# UI Configuration
+ui:
+  theme: "light"
+  sidebar_expanded: true
+  show_sources: true
+  max_message_history: 50
+
+# Security Configuration
+security:
+  session_timeout: 3600
+  max_file_size: "10MB"
+  allowed_file_types: ["txt", "pdf", "docx", "md"]

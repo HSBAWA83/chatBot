@@ -1,0 +1,376 @@
+2025-06-03 22:18:23,596 - httpx - INFO - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+2025-06-03 22:18:23,600 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-06-03 22:18:23,600 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-06-03 22:19:47,606 - httpx - INFO - HTTP Request: GET http://localhost:6333/collections "HTTP/1.1 200 OK"
+2025-06-03 22:19:47,618 - app.services.logging_service - INFO - Request - Session: session_20250603_221745, User: default_user, Message: what do you mean by warehouse?...
+2025-06-03 22:19:50,391 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-03 22:19:50,392 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-03 22:19:50,393 - app.services.logging_service - INFO - Response - Session: session_20250603_221745, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-03 22:20:16,323 - httpx - INFO - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+2025-06-03 22:20:16,325 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-06-03 22:20:16,325 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-06-03 22:21:40,558 - httpx - INFO - HTTP Request: GET http://localhost:6333/collections "HTTP/1.1 200 OK"
+2025-06-03 22:21:40,569 - app.services.logging_service - INFO - Request - Session: session_20250603_221745, User: default_user, Message: what information is available with you?...
+2025-06-03 22:21:40,589 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-03 22:21:40,589 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-03 22:21:40,592 - app.services.logging_service - INFO - Response - Session: session_20250603_221745, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-04 22:13:13,810 - httpx - INFO - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+2025-06-04 22:13:13,812 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-06-04 22:13:13,813 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-06-04 22:14:37,343 - httpx - INFO - HTTP Request: GET http://localhost:6333/collections "HTTP/1.1 200 OK"
+2025-06-04 22:14:37,360 - app.services.logging_service - INFO - Request - Session: session_20250604_221303, User: default_user, Message: warehouse...
+2025-06-04 22:14:38,258 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:14:38,259 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-04 22:14:38,261 - app.services.logging_service - INFO - Response - Session: session_20250604_221303, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-04 22:21:21,715 - httpx - INFO - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+2025-06-04 22:21:21,717 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-06-04 22:21:21,717 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-06-04 22:22:44,975 - httpx - INFO - HTTP Request: GET http://localhost:6333/collections "HTTP/1.1 200 OK"
+2025-06-04 22:22:44,993 - app.services.logging_service - INFO - Request - Session: session_20250604_221303, User: default_user, Message: please provide some information about inbound shipment in warehouse...
+2025-06-04 22:22:45,442 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:22:45,443 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-04 22:22:45,445 - app.services.logging_service - INFO - Response - Session: session_20250604_221303, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-04 22:40:37,783 - app.services.logging_service - INFO - Request - Session: session_20250604_224011, User: default_user, Message: what role inbound shipments play in warehouse?...
+2025-06-04 22:40:38,366 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:40:38,367 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-04 22:40:38,367 - app.services.chat_service - ERROR - Error in get_response: 'dict' object has no attribute 'content'
+2025-06-04 22:40:38,369 - app.services.logging_service - ERROR - Error - Session: session_20250604_224011, Error: Error processing message: 'dict' object has no attribute 'content'
+2025-06-04 22:40:51,874 - app.services.logging_service - INFO - Request - Session: session_20250604_224011, User: default_user, Message: warehouse management?...
+2025-06-04 22:40:52,461 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:40:52,462 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-04 22:40:52,463 - app.services.logging_service - INFO - Response - Session: session_20250604_224011, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-04 22:40:59,273 - app.services.logging_service - INFO - Request - Session: session_20250604_224011, User: default_user, Message: inbound shipment?...
+2025-06-04 22:40:59,862 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:40:59,863 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-04 22:40:59,863 - app.services.chat_service - ERROR - Error in get_response: 'dict' object has no attribute 'content'
+2025-06-04 22:40:59,865 - app.services.logging_service - ERROR - Error - Session: session_20250604_224011, Error: Error processing message: 'dict' object has no attribute 'content'
+2025-06-04 22:41:21,971 - app.services.logging_service - INFO - Request - Session: session_20250604_224011, User: default_user, Message: inbound shipments?...
+2025-06-04 22:41:22,017 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:41:22,018 - app.services.quadrant_service - INFO - Found 3 similar documents for query
+2025-06-04 22:41:22,018 - app.services.chat_service - ERROR - Error in get_response: 'dict' object has no attribute 'content'
+2025-06-04 22:41:22,019 - app.services.logging_service - ERROR - Error - Session: session_20250604_224011, Error: Error processing message: 'dict' object has no attribute 'content'
+2025-06-04 22:41:50,322 - app.services.logging_service - INFO - Request - Session: session_20250604_224136, User: default_user, Message: inbound shipments?...
+2025-06-04 22:41:50,368 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:41:50,369 - app.services.quadrant_service - INFO - Found 3 similar documents for query
+2025-06-04 22:41:50,369 - app.services.chat_service - ERROR - Error in get_response: 'dict' object has no attribute 'content'
+2025-06-04 22:41:50,371 - app.services.logging_service - ERROR - Error - Session: session_20250604_224136, Error: Error processing message: 'dict' object has no attribute 'content'
+2025-06-04 22:42:13,003 - app.services.logging_service - INFO - Request - Session: session_20250604_224206, User: default_user, Message: inbound shipnent?...
+2025-06-04 22:42:13,604 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:42:13,605 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-04 22:42:13,605 - app.services.chat_service - ERROR - Error in get_response: 'dict' object has no attribute 'content'
+2025-06-04 22:42:13,608 - app.services.logging_service - ERROR - Error - Session: session_20250604_224206, Error: Error processing message: 'dict' object has no attribute 'content'
+2025-06-04 22:42:30,974 - app.services.logging_service - INFO - Request - Session: session_20250604_224206, User: default_user, Message: warehouse management?...
+2025-06-04 22:42:31,020 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:42:31,021 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-04 22:42:31,022 - app.services.logging_service - INFO - Response - Session: session_20250604_224206, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-04 22:42:45,969 - app.services.logging_service - INFO - Request - Session: session_20250604_224206, User: default_user, Message: what happens in warehouse management?...
+2025-06-04 22:42:46,549 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:42:46,550 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-04 22:42:46,552 - app.services.logging_service - INFO - Response - Session: session_20250604_224206, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-04 22:50:53,232 - app.services.logging_service - INFO - Request - Session: session_20250604_225045, User: default_user, Message: inbound shipment?...
+2025-06-04 22:50:53,402 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:50:53,402 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-04 22:50:53,402 - app.services.chat_service - ERROR - Error in get_response: 'dict' object has no attribute 'content'
+2025-06-04 22:50:53,404 - app.services.logging_service - ERROR - Error - Session: session_20250604_225045, Error: Error processing message: 'dict' object has no attribute 'content'
+2025-06-04 22:50:57,733 - app.services.logging_service - INFO - Request - Session: session_20250604_225045, User: default_user, Message: warehouse?...
+2025-06-04 22:50:58,592 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:50:58,593 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-04 22:50:58,595 - app.services.logging_service - INFO - Response - Session: session_20250604_225045, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-04 22:51:22,004 - app.services.logging_service - INFO - Request - Session: session_20250604_225045, User: default_user, Message: what do you know?...
+2025-06-04 22:51:22,110 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:51:22,111 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-04 22:51:22,114 - app.services.logging_service - INFO - Response - Session: session_20250604_225045, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-04 22:51:47,589 - app.services.logging_service - INFO - Request - Session: session_20250604_225045, User: default_user, Message: what role does inbound shipment plays in warehouse management?...
+2025-06-04 22:51:48,077 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:51:48,078 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-04 22:51:48,078 - app.services.chat_service - ERROR - Error in get_response: 'dict' object has no attribute 'content'
+2025-06-04 22:51:48,081 - app.services.logging_service - ERROR - Error - Session: session_20250604_225045, Error: Error processing message: 'dict' object has no attribute 'content'
+2025-06-04 22:59:48,309 - app.services.logging_service - INFO - Request - Session: session_20250604_225827, User: default_user, Message: inbound shipment?...
+2025-06-04 22:59:48,454 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 22:59:48,456 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-04 22:59:48,690 - app.services.chat_service - ERROR - LLM API call failed: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2025-06-04 22:59:48,691 - app.services.logging_service - INFO - Response - Session: session_20250604_225827, Response: I apologize, but I'm having trouble generating a response right now. Please try again...., Time: Nones
+2025-06-04 23:00:28,231 - app.services.logging_service - INFO - Request - Session: session_20250604_225827, User: default_user, Message: Tell me something about warehouse management? what types of shipments it has?...
+2025-06-04 23:00:28,480 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 23:00:28,480 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-04 23:00:28,480 - app.services.chat_service - ERROR - LLM API call failed: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2025-06-04 23:00:28,482 - app.services.logging_service - INFO - Response - Session: session_20250604_225827, Response: I apologize, but I'm having trouble generating a response right now. Please try again...., Time: Nones
+2025-06-04 23:07:33,365 - app.services.logging_service - INFO - Request - Session: session_20250604_230719, User: default_user, Message: warehouse management? what are the types of shipments are there?...
+2025-06-04 23:07:33,969 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 23:07:33,969 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-04 23:07:34,179 - app.services.chat_service - ERROR - LLM API call failed: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2025-06-04 23:07:34,181 - app.services.logging_service - INFO - Response - Session: session_20250604_230719, Response: I apologize, but I'm having trouble generating a response right now. Please try again...., Time: Nones
+2025-06-04 23:07:43,161 - app.services.logging_service - INFO - Request - Session: session_20250604_230719, User: default_user, Message: inbound shipment...
+2025-06-04 23:07:43,262 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 23:07:43,262 - app.services.quadrant_service - INFO - Found 3 similar documents for query
+2025-06-04 23:07:43,263 - app.services.chat_service - ERROR - LLM API call failed: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2025-06-04 23:07:43,265 - app.services.logging_service - INFO - Response - Session: session_20250604_230719, Response: I apologize, but I'm having trouble generating a response right now. Please try again...., Time: Nones
+2025-06-04 23:16:31,310 - app.services.logging_service - INFO - Request - Session: session_20250604_231620, User: default_user, Message: what do you mean by warehouse management?...
+2025-06-04 23:16:31,913 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 23:16:31,914 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-04 23:16:31,915 - app.services.logging_service - INFO - Response - Session: session_20250604_231620, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-04 23:16:40,682 - app.services.logging_service - INFO - Request - Session: session_20250604_231620, User: default_user, Message: inbound shipments?...
+2025-06-04 23:16:40,790 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 23:16:40,791 - app.services.quadrant_service - INFO - Found 3 similar documents for query
+2025-06-04 23:16:40,974 - app.services.chat_service - ERROR - LLM API call failed: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2025-06-04 23:16:40,976 - app.services.logging_service - INFO - Response - Session: session_20250604_231620, Response: I apologize, but I'm having trouble generating a response right now. Please try again...., Time: Nones
+2025-06-04 23:19:17,117 - app.services.logging_service - INFO - Request - Session: session_20250604_231911, User: default_user, Message: inbound shipment?...
+2025-06-04 23:19:17,352 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 23:19:17,354 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-04 23:19:17,354 - app.services.chat_service - ERROR - LLM API call failed: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2025-06-04 23:19:17,357 - app.services.logging_service - INFO - Response - Session: session_20250604_231911, Response: I apologize, but I'm having trouble generating a response right now. Please try again...., Time: Nones
+2025-06-04 23:20:20,311 - app.services.logging_service - INFO - Request - Session: session_20250604_231911, User: default_user, Message: warehouse management?...
+2025-06-04 23:20:20,420 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 23:20:20,421 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-04 23:20:20,423 - app.services.logging_service - INFO - Response - Session: session_20250604_231911, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-04 23:20:45,093 - app.services.logging_service - INFO - Request - Session: session_20250604_231911, User: default_user, Message: inventory?...
+2025-06-04 23:20:45,191 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 23:20:45,192 - app.services.quadrant_service - INFO - Found 1 similar documents for query
+2025-06-04 23:20:45,192 - app.services.chat_service - ERROR - LLM API call failed: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2025-06-04 23:20:45,193 - app.services.logging_service - INFO - Response - Session: session_20250604_231911, Response: I apologize, but I'm having trouble generating a response right now. Please try again...., Time: Nones
+2025-06-04 23:28:23,704 - app.services.logging_service - INFO - Request - Session: session_20250604_232816, User: default_user, Message: inbound shipments?...
+2025-06-04 23:28:23,849 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 23:28:23,850 - app.services.quadrant_service - INFO - Found 3 similar documents for query
+2025-06-04 23:28:25,921 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-06-04 23:28:25,922 - openai._base_client - INFO - Retrying request to /chat/completions in 0.410953 seconds
+2025-06-04 23:28:27,411 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-06-04 23:28:27,412 - openai._base_client - INFO - Retrying request to /chat/completions in 0.892809 seconds
+2025-06-04 23:28:32,195 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-06-04 23:28:32,198 - app.services.chat_service - ERROR - LLM API call failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-06-04 23:28:32,202 - app.services.logging_service - INFO - Response - Session: session_20250604_232816, Response: I apologize, but I'm having trouble generating a response right now. Please try again...., Time: Nones
+2025-06-04 23:30:48,609 - app.services.logging_service - INFO - Request - Session: session_20250604_232816, User: default_user, Message: warehouse management?...
+2025-06-04 23:30:48,726 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-04 23:30:48,727 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-04 23:30:48,729 - app.services.logging_service - INFO - Response - Session: session_20250604_232816, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-05 11:10:45,507 - app.services.logging_service - INFO - Request - Session: session_20250605_111038, User: default_user, Message: inbound shipment?...
+2025-06-05 11:10:45,573 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 11:10:45,574 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-05 11:10:46,731 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-06-05 11:10:46,732 - openai._base_client - INFO - Retrying request to /chat/completions in 0.427130 seconds
+2025-06-05 11:10:47,842 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-06-05 11:10:47,843 - openai._base_client - INFO - Retrying request to /chat/completions in 0.881749 seconds
+2025-06-05 11:10:49,405 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-06-05 11:10:49,406 - app.services.chat_service - ERROR - LLM API call failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-06-05 11:10:49,409 - app.services.logging_service - INFO - Response - Session: session_20250605_111038, Response: I apologize, but I'm having trouble generating a response right now. Please try again...., Time: Nones
+2025-06-05 12:13:00,706 - app.services.logging_service - INFO - Request - Session: session_20250605_121255, User: default_user, Message: inbound shipments?...
+2025-06-05 12:13:00,865 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:13:00,866 - app.services.quadrant_service - INFO - Found 3 similar documents for query
+2025-06-05 12:13:02,657 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-06-05 12:13:02,659 - app.services.chat_service - ERROR - LLM API call failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: 4BbrQSSU************************************************************************RCcT. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-06-05 12:13:02,663 - app.services.logging_service - INFO - Response - Session: session_20250605_121255, Response: I apologize, but I'm having trouble generating a response right now. Please try again...., Time: Nones
+2025-06-05 12:22:36,097 - app.services.logging_service - INFO - Request - Session: session_20250605_122218, User: default_user, Message: inbound shipment?...
+2025-06-05 12:22:36,281 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:22:36,282 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-05 12:22:37,178 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-06-05 12:22:37,179 - openai._base_client - INFO - Retrying request to /chat/completions in 0.493343 seconds
+2025-06-05 12:22:38,312 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-06-05 12:22:38,313 - openai._base_client - INFO - Retrying request to /chat/completions in 0.761182 seconds
+2025-06-05 12:22:39,762 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-06-05 12:22:39,763 - app.services.chat_service - ERROR - LLM API call failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-06-05 12:22:39,767 - app.services.logging_service - INFO - Response - Session: session_20250605_122218, Response: I apologize, but I'm having trouble generating a response right now. Please try again...., Time: Nones
+2025-06-05 12:38:39,200 - app.services.logging_service - INFO - Request - Session: session_20250605_123731, User: default_user, Message: inbound shipments?...
+2025-06-05 12:38:39,357 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:38:39,358 - app.services.quadrant_service - INFO - Found 3 similar documents for query
+2025-06-05 12:38:41,703 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-05 12:38:41,714 - app.services.logging_service - INFO - Response - Session: session_20250605_123731, Response: Based on the context provided, an inbound shipment has been received at dock 5, and a specific SKU (..., Time: Nones
+2025-06-05 12:40:42,377 - app.services.logging_service - INFO - Request - Session: session_20250605_123731, User: default_user, Message: warehouse management and shipments?...
+2025-06-05 12:40:42,498 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:40:42,499 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-05 12:40:44,704 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-05 12:40:44,715 - app.services.logging_service - INFO - Response - Session: session_20250605_123731, Response: Based on the context provided, warehouse management involves the efficient organization and supervis..., Time: Nones
+2025-06-05 12:46:10,808 - app.services.logging_service - INFO - Request - Session: session_20250605_124600, User: default_user, Message: warehouse management and the role of shipments?...
+2025-06-05 12:46:10,914 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:46:10,914 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-05 12:46:12,806 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-05 12:46:12,809 - app.services.logging_service - INFO - Response - Session: session_20250605_124600, Response: Based on the context provided, warehouse management plays a crucial role in handling shipments effec..., Time: Nones
+2025-06-05 12:48:18,510 - app.services.logging_service - INFO - Request - Session: session_20250605_124600, User: default_user, Message: warehouse management plays a crucial role in handling shipments effectively. This includes tasks suc...
+2025-06-05 12:48:18,725 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:48:18,726 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-05 12:48:18,728 - app.services.logging_service - INFO - Response - Session: session_20250605_124600, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-05 12:48:50,260 - app.services.logging_service - INFO - Request - Session: session_20250605_124600, User: default_user, Message: I am looking information about warehouse management and how does the inventory plays role in shipmen...
+2025-06-05 12:48:50,354 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:48:50,355 - app.services.quadrant_service - INFO - Found 1 similar documents for query
+2025-06-05 12:48:52,246 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-05 12:48:52,257 - app.services.logging_service - INFO - Response - Session: session_20250605_124600, Response: Inventory plays a crucial role in shipments within warehouse management. Proper inventory management..., Time: Nones
+2025-06-05 12:49:53,929 - app.services.logging_service - INFO - Request - Session: session_20250605_124924, User: default_user, Message: I am looking for information around warehouse management and what role does inventory management pla...
+2025-06-05 12:49:54,030 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:49:54,031 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-05 12:49:54,033 - app.services.logging_service - INFO - Response - Session: session_20250605_124924, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-05 12:50:18,278 - app.services.logging_service - INFO - Request - Session: session_20250605_124924, User: default_user, Message: I am looking for information around warehouse management and what role does inventory management pla...
+2025-06-05 12:50:18,323 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:50:18,323 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-05 12:50:18,325 - app.services.logging_service - INFO - Response - Session: session_20250605_124924, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-05 12:50:27,413 - app.services.logging_service - INFO - Request - Session: session_20250605_124924, User: default_user, Message: I am looking for information around warehouse management and what role does inventory management pla...
+2025-06-05 12:50:27,455 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:50:27,455 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-05 12:50:27,457 - app.services.logging_service - INFO - Response - Session: session_20250605_124924, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-05 12:50:33,626 - app.services.logging_service - INFO - Request - Session: session_20250605_125029, User: default_user, Message: I am looking for information around warehouse management and what role does inventory management pla...
+2025-06-05 12:50:33,668 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:50:33,669 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-05 12:50:33,671 - app.services.logging_service - INFO - Response - Session: session_20250605_125029, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-05 12:50:55,345 - app.services.logging_service - INFO - Request - Session: session_20250605_125029, User: default_user, Message: I am looking for information around warehouse management and what role does inventory management pla...
+2025-06-05 12:50:55,388 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:50:55,389 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-05 12:50:55,391 - app.services.logging_service - INFO - Response - Session: session_20250605_125029, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-05 12:51:00,575 - app.services.logging_service - INFO - Request - Session: session_20250605_125057, User: default_user, Message: I am looking for information around warehouse management and what role does inventory management pla...
+2025-06-05 12:51:00,619 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:51:00,619 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-05 12:51:00,620 - app.services.logging_service - INFO - Response - Session: session_20250605_125057, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-05 12:51:18,081 - app.services.logging_service - INFO - Request - Session: session_20250605_125057, User: default_user, Message: how does the blood being tested in laboratories?...
+2025-06-05 12:51:18,184 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-05 12:51:18,184 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-06-05 12:51:18,186 - app.services.logging_service - INFO - Response - Session: session_20250605_125057, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-06-11 11:02:33,940 - app.services.logging_service - INFO - Request - Session: session_20250611_110110, User: default_user, Message: what is role of inbound shipments for warehouse management ?...
+2025-06-11 11:02:34,159 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-11 11:02:34,161 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-11 11:02:36,779 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-11 11:02:36,801 - app.services.logging_service - INFO - Response - Session: session_20250611_110110, Response: Inbound shipments play a crucial role in warehouse management as they involve the receipt of goods a..., Time: Nones
+2025-06-11 11:07:48,268 - app.services.logging_service - INFO - Request - Session: session_20250611_110110, User: default_user, Message: what is the role of inventory for warehouse management?...
+2025-06-11 11:07:48,426 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-11 11:07:48,426 - app.services.quadrant_service - INFO - Found 1 similar documents for query
+2025-06-11 11:07:50,379 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-11 11:07:50,385 - app.services.logging_service - INFO - Response - Session: session_20250611_110110, Response: Inventory plays a critical role in warehouse management as it represents the stock of goods and prod..., Time: Nones
+2025-06-11 11:08:54,053 - app.services.logging_service - INFO - Request - Session: session_20250611_110110, User: default_user, Message: what happens in here Inventory plays a critical role in warehouse management as it represents the st...
+2025-06-11 11:08:54,472 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-11 11:08:54,473 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-11 11:08:55,738 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-11 11:08:55,747 - app.services.logging_service - INFO - Response - Session: session_20250611_110110, Response: It seems like you have repeated the information about the role of inventory in warehouse management ..., Time: Nones
+2025-06-11 11:09:31,914 - app.services.logging_service - INFO - Request - Session: session_20250611_110110, User: default_user, Message: Inbound shipments play a crucial role in warehouse management as they involve the receipt of goods a...
+2025-06-11 11:09:32,184 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-11 11:09:32,184 - app.services.quadrant_service - INFO - Found 1 similar documents for query
+2025-06-11 11:09:33,092 - app.services.logging_service - INFO - Request - Session: session_20250611_110110, User: default_user, Message: Inventory plays a critical role in warehouse management as it represents the stock of goods and prod...
+2025-06-11 11:09:33,169 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-11 11:09:33,170 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-11 11:09:34,317 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-11 11:09:34,507 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-11 11:09:34,511 - app.services.logging_service - INFO - Response - Session: session_20250611_110110, Response: It seems like you've provided a detailed overview of the critical role that inventory plays in wareh..., Time: Nones
+2025-06-13 14:29:47,707 - app.services.logging_service - INFO - Request - Session: session_20250613_142814, User: default_user, Message: what is the role of inbound shipments in warehouse management?...
+2025-06-13 14:29:47,899 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-06-13 14:29:47,900 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-06-13 14:29:50,832 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-13 14:29:50,842 - app.services.logging_service - INFO - Response - Session: session_20250613_142814, Response: Inbound shipments play a crucial role in warehouse management as they are the goods or products that..., Time: Nones
+2025-07-30 18:34:07,293 - app.services.logging_service - INFO - Request - Session: session_20250730_183335, User: default_user, Message: what is the role of inventory in warehouse management?...
+2025-07-30 18:34:07,482 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-07-30 18:34:07,483 - app.services.quadrant_service - INFO - Found 1 similar documents for query
+2025-07-30 18:34:13,179 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-30 18:34:13,191 - app.services.logging_service - INFO - Response - Session: session_20250730_183335, Response: Inventory plays a crucial role in warehouse management as it involves tracking and managing all the ..., Time: Nones
+2025-07-30 18:36:05,373 - app.services.logging_service - INFO - Request - Session: session_20250730_183335, User: default_user, Message: what is the role of inventory in warehouse management and provide the java spring boot code, it shou...
+2025-07-30 18:36:05,473 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-07-30 18:36:05,473 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-07-30 18:36:05,475 - app.services.logging_service - INFO - Response - Session: session_20250730_183335, Response: I couldn't find relevant information for your query. Could you please rephrase or provide more detai..., Time: Nones
+2025-07-30 18:48:06,881 - app.services.logging_service - INFO - Request - Session: session_20250730_184754, User: default_user, Message: what is the role of inventory in warehouse management?...
+2025-07-30 18:48:06,994 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-07-30 18:48:06,994 - app.services.quadrant_service - INFO - Found 1 similar documents for query
+2025-07-30 18:48:07,104 - app.services.chat_service - ERROR - LLM API call failed: Object of type MessageRole is not JSON serializable
+2025-07-30 18:48:07,106 - app.services.logging_service - INFO - Response - Session: session_20250730_184754, Response: I apologize, but I'm having trouble generating a response right now. Please try again...., Time: Nones
+2025-07-30 18:52:02,963 - app.services.logging_service - INFO - Request - Session: session_20250730_185117, User: default_user, Message: what is the role of inventory for warehouse management?...
+2025-07-30 18:52:03,090 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-07-30 18:52:03,090 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-07-30 18:52:08,212 - openai._base_client - INFO - Retrying request to /chat/completions in 0.417316 seconds
+2025-07-30 18:52:15,166 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-30 18:52:15,176 - app.services.logging_service - INFO - Response - Session: session_20250730_185117, Response: Understanding the role of inventory in warehouse management is crucial for efficient operations. Inv..., Time: Nones
+2025-07-30 18:55:51,465 - app.services.logging_service - INFO - Request - Session: session_20250730_185117, User: default_user, Message: what is the role of inventory for warehouse management?...
+2025-07-30 18:55:51,614 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-07-30 18:55:51,615 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-07-30 18:55:56,621 - openai._base_client - INFO - Retrying request to /chat/completions in 0.443896 seconds
+2025-07-30 18:56:01,497 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-30 18:56:01,500 - app.services.logging_service - INFO - Response - Session: session_20250730_185117, Response: To provide more tailored assistance, here are some suggested topics related to the role of inventory..., Time: Nones
+2025-07-30 18:59:17,663 - app.services.logging_service - INFO - Request - Session: session_20250730_185850, User: default_user, Message: what is the role of inventory in warehouse management?...
+2025-07-30 18:59:17,790 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-07-30 18:59:17,791 - app.services.quadrant_service - INFO - Found 0 similar documents for query
+2025-07-30 18:59:17,791 - app.services.chat_service - INFO - LLM Final Prompt:
+I couldn't find specific information in our knowledge base for your question: "what is the role of inventory in warehouse management?"
+
+However, I can help you by:
+1. Suggesting related topics to explore
+2. Providing general guidance on the subject
+3. Recommending how to rephrase your question
+
+Would you like me to help you with any of these options?
+
+
+[Context Metadata: Session: session_20250730_185850, Query Type: ['explanation'], Sources Found: 0]
+2025-07-30 18:59:23,917 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-30 18:59:23,923 - app.services.logging_service - INFO - Response - Session: session_20250730_185850, Response: Inventory plays a crucial role in warehouse management by serving as a buffer between the supply and..., Time: Nones
+2025-07-30 21:11:39,910 - app.services.logging_service - INFO - Request - Session: session_20250730_185850, User: default_user, Message: asdfas...
+2025-07-30 21:11:40,178 - httpx - INFO - HTTP Request: POST http://localhost:6333/collections/knowledge_base/points/search "HTTP/1.1 200 OK"
+2025-07-30 21:11:40,179 - app.services.quadrant_service - INFO - Found 2 similar documents for query
+2025-07-30 21:11:40,179 - app.services.chat_service - INFO - LLM Final Prompt:
+Based on the following information:
+
+1. Inventory updated for SKU12345 in zone A3 after putaway process. (Title: , Source: ) [Relevance: 0.30]
+
+2. Inventory updated for SKU12345 in zone A3 after putaway process. (Title: , Source: ) [Relevance: 0.30]
+
+Please answer this question: asdfas
+
+Provide a clear, concise response.
+
+
+[Context Metadata: Session: session_20250730_185850, Query Type: [], Sources Found: 2]
+2025-07-30 21:11:45,188 - openai._base_client - INFO - Retrying request to /chat/completions in 0.472996 seconds
+2025-07-30 21:11:48,137 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-30 21:11:48,141 - app.services.logging_service - INFO - Response - Session: session_20250730_185850, Response: I'm sorry, but based on the provided information, it seems that the question "asdfas" does not have ..., Time: Nones

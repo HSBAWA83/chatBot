@@ -1,0 +1,5 @@
+{"id": "wms-001", "content": "Inbound shipment received at dock 5. SKU12345 scanned and verified.", "metadata": {"system": "WMS", "module": "Inbound", "doc_type": "log", "location": "Dock 5"}}
+{"id": "wms-002", "content": "Inventory updated for SKU12345 in zone A3 after putaway process.", "metadata": {"system": "WMS", "module": "Inventory", "doc_type": "update", "location": "Zone A3"}}
+{"id": "wms-003", "content": "Pick list generated for order ORD4567. Items include SKU12345, SKU67890.", "metadata": {"system": "WMS", "module": "Order Fulfillment", "doc_type": "picklist", "order_id": "ORD4567"}}
+{"id": "wms-004", "content": "Cycle count completed in zone B2. Discrepancy found in SKU98765.", "metadata": {"system": "WMS", "module": "Inventory", "doc_type": "audit", "location": "Zone B2"}}
+{"id": "wms-005", "content": "Order ORD4567 packed and shipped via CarrierX, tracking number TRK123456.", "metadata": {"system": "WMS", "module": "Shipping", "doc_type": "shipment", "order_id": "ORD4567"}}
